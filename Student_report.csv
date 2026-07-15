@@ -1,0 +1,11 @@
+Name,Department,Gender,Python,AI,Math,English,Total,Average,Grade,Result
+Amit,CSE,Male,85,90,80,75,330,82.5,B,Pass
+Neha,CSE,Female,92,88,91,95,366,91.5,A,Pass
+Rahul,ECE,Male,70,72,68,74,284,71.0,C,Pass
+Priya,ECE,Female,78,82,80,85,325,81.25,B,Pass
+Karan,EEE,Male,60,65,62,70,257,64.25,C,Pass
+Sneha,EEE,Female,95,94,96,92,377,94.25,A,Pass
+Arjun,CSE,Male,88,86,90,84,348,87.0,B,Pass
+Anjali,ECE,Female,83,85,81,87,336,84.0,B,Pass
+Vivek,EEE,Male,72,68,70,73,283,70.75,C,Pass
+Pooja,CSE,Female,91,93,89,94,367,91.75,A,Pass
